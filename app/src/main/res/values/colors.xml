@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sage / Teal Green Design System Theme -->
+    <color name="primaryColor">#2D7A6E</color>
+    <color name="primaryLightColor">#5FBCA3</color>
+    <color name="primaryDarkColor">#1C544B</color>
+    <color name="secondaryColor">#2D7A6E</color>
+    <color name="secondaryLightColor">#EBF7F5</color>
+    <color name="secondaryDarkColor">#153A34</color>
+    <color name="primaryTextColor">#FFFFFF</color>
+    <color name="secondaryTextColor">#223330</color>
+    <color name="backgroundColor">#FAFBF9</color>
+    <color name="textColor">#223330</color>
+    <color name="textColorLight">#5C6B67</color>
+
+    <!-- Specific Color Palettes -->
+    <color name="sage_green_primary">#2D7A6E</color>
+    <color name="sage_green_light">#5FBCA3</color>
+    <color name="sage_green_soft">#EBF7F5</color>
+    <color name="off_white">#FAFBF9</color>
+    <color name="dark_slate">#223330</color>
+    <color name="slate_grey">#5C6B67</color>
+    <color name="accent_pastel_peach">#FFEBE3</color>
+    <color name="accent_pastel_pink">#FFEBF0</color>
+    <color name="indicator_inactive_color">#D1DCD9</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

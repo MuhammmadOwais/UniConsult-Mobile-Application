@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="360dp"
+    android:viewportWidth="360"
+    android:viewportHeight="360">
+    
+    <!-- Curved top section with gradient -->
+    <path
+        android:pathData="M 0,0 L 360,0 L 360,300 Q 180,240 0,300 Z">
+        <gradient
+            android:type="linear"
+            android:startX="180"
+            android:startY="0"
+            android:endX="180"
+            android:endY="300">
+            <item android:color="#5FBCA3" android:offset="0.0" />
+            <item android:color="#2D7A6E" android:offset="1.0" />
+        </gradient>
+    </path>
+
+    <!-- Subtle decorative outline rings at top right -->
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="#3FFFFFFF"
+        android:pathData="M 280,-40 A 100,100 0 0,1 380,60" />
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="#2FFFFFFF"
+        android:pathData="M 260,-40 A 120,120 0 0,1 380,80" />
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="#1FFFFFFF"
+        android:pathData="M 240,-40 A 140,140 0 0,1 380,100" />
+</vector>

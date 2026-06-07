@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "899220765829",
+    "project_id": "uniconsult-7bfe0",
+    "storage_bucket": "uniconsult-7bfe0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:899220765829:android:95c696e50b5a9d397dbdec",
+        "android_client_info": {
+          "package_name": "com.example.uniconsult"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "899220765829-clulejjrp2f0nscdrh52j6m99usgrr1n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.uniconsult",
+            "certificate_hash": "f7171731731019485d11fca0a75d3eb8ea610da2"
+          }
+        },
+        {
+          "client_id": "899220765829-llnpikkit5vnbkg8fnfnoc6fjkcuvo1r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzkiXSicHNpeda56uGY3NA8akNK5cUafg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "899220765829-llnpikkit5vnbkg8fnfnoc6fjkcuvo1r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

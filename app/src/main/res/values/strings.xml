@@ -1,0 +1,113 @@
+<resources>
+    <string name="app_name">UniConsult</string>
+    <string name="default_web_client_id">899220765829-dummy.apps.googleusercontent.com</string>
+    <string name="onboarding_title_1">Book Appointments Easily</string>
+    <string name="onboarding_desc_1">Find the best doctors and book your appointments in just a few taps.</string>
+    <string name="onboarding_title_2">Track Your Queue Live</string>
+    <string name="onboarding_desc_2">No more waiting in crowded rooms. Track your queue position in real-time.</string>
+    <string name="onboarding_title_3">Keep Health Records</string>
+    <string name="onboarding_desc_3">Store and manage your basic medical records safely and securely.</string>
+    <string name="btn_get_started">Get Started</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_skip">Skip</string>
+
+    <!-- Auth Strings -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Login to manage your appointments and records.</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="no_account">Don\'t have an account? Sign up</string>
+
+    <string name="signup_title">Create Account</string>
+    <string name="signup_subtitle">Join UniConsult to book top doctors.</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="btn_signup">Sign Up</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- Profile Setup Strings -->
+    <string name="profile_setup_title">Complete Your Profile</string>
+    <string name="profile_setup_subtitle">Doctors need this information before consultation.</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="age_hint">Age</string>
+    <string name="dob_hint">Date of Birth (DOB)</string>
+    <string name="gender_hint">Gender</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="gender_other">Other</string>
+    <string name="blood_group_hint">Blood Group</string>
+    <string name="phone_hint">Phone Number</string>
+    <string name="chronic_conditions_hint">Chronic Conditions (Optional)</string>
+    <string name="btn_save_profile">Save Profile</string>
+
+    <!-- Home Dashboard Strings -->
+    <string name="home_greeting">Hello, John</string>
+    <string name="home_sub_greeting">How are you feeling today?</string>
+    <string name="upcoming_appointment">Upcoming Appointment</string>
+    <string name="search_doctor_hint">Search doctors, specialties...</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="action_find_doctor">Find Doctor</string>
+    <string name="action_my_appointments">Appointments</string>
+    <string name="action_health_records">Health Records</string>
+    <string name="action_symptom_checker">Symptom Checker</string>
+    <string name="nearby_doctors">Nearby Doctors</string>
+    <string name="see_all">See All</string>
+
+    <!-- Doctor Search & Profile Strings -->
+    <string name="title_doctor_search">Find a Doctor</string>
+    <string name="filter_specialty">Specialty</string>
+    <string name="filter_availability">Availability</string>
+    <string name="filter_gender">Gender</string>
+    <string name="about_doctor">About Doctor</string>
+    <string name="reviews_title">Reviews</string>
+    <string name="btn_book_appointment">Book Appointment</string>
+
+    <!-- Booking Strings -->
+    <string name="title_book_appointment">Select Date &amp; Time</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_time">Select Time Slot</string>
+    <string name="visit_reason_hint">Reason for visit (e.g. Headache and fever)</string>
+    <string name="btn_confirm_booking">Confirm Booking</string>
+
+    <!-- Queue Tracker Strings -->
+    <string name="title_queue_tracker">Live Queue Tracker</string>
+    <string name="your_token_label">Your Token Number</string>
+    <string name="current_token_label">Current Token</string>
+    <string name="patients_ahead">Patients Ahead:</string>
+    <string name="est_wait_time">Estimated Wait Time:</string>
+    <string name="clinic_location">Clinic Location</string>
+    <string name="status_on_time">On Time</string>
+
+    <!-- Appointment History Strings -->
+    <string name="title_appointment_history">Appointment History</string>
+    <string name="tab_upcoming">Upcoming</string>
+    <string name="tab_past">Past</string>
+
+    <!-- Health Records Strings -->
+    <string name="title_health_records">My Health Records</string>
+    <string name="record_diagnosis">Diagnosis:</string>
+    <string name="record_prescription">Prescription:</string>
+
+    <!-- AI Chat & Prescription Strings -->
+    <string name="title_ai_chat">AI Health Assistant</string>
+    <string name="ai_disclaimer">AI provides general guidance, not medical diagnosis.</string>
+    <string name="chat_input_hint">Type your symptoms here...</string>
+    <string name="title_digital_prescription">Digital Prescription</string>
+    <string name="btn_download_pdf">Download PDF</string>
+
+    <!-- Doctor App Flow Strings -->
+    <string name="doctor_greeting">Dr. Ahmed</string>
+    <string name="doctor_sub_greeting">You have 5 patients waiting today.</string>
+    <string name="current_patient">Current Patient</string>
+    <string name="action_manage_schedule">Manage Schedule</string>
+    <string name="action_my_patients">My Patients</string>
+    <string name="action_write_prescription">Write Prescription</string>
+    <string name="title_doctor_dashboard">Doctor Dashboard</string>
+    <string name="title_manage_schedule">Manage Schedule</string>
+    <string name="title_write_prescription">New Prescription</string>
+    <string name="patient_queue">Patient Queue</string>
+    <string name="start_consultation">Start Consultation</string>
+    <string name="btn_save_prescription">Save &amp; Send Prescription</string>
+    <string name="hint_medicines">Medicines (e.g. Paracetamol 500mg)</string>
+    <string name="hint_notes">Additional Notes / Instructions</string>
+</resources>
